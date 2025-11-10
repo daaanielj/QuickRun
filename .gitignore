@@ -1,0 +1,12 @@
+# Rust build files
+/target/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cargo lock file (optional if library)
+/Cargo.lock
